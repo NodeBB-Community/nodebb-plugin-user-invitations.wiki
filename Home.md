@@ -8,7 +8,7 @@ sorted set
 value: email of invitee
 score: user that sent invitation
 
-'user:invitedBy'
+'user:invitedby'
 
 sorted set
 value: a uid
